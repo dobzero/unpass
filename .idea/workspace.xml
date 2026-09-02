@@ -11,63 +11,137 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ebb7e13-dfea-453b-b5d5-e22f980146b9" name="Changes" comment="" />
+    <list default="true" id="8ebb7e13-dfea-453b-b5d5-e22f980146b9" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.rs" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ExecutionTargetManager" SELECTED_TARGET="RsBuildProfile:dev" />
+  <component name="ExecutionTargetManager" SELECTED_TARGET="RsBuildProfile:release" />
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Rust File" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="XOO5dw5d" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
-}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="9.284576946868945E-44" />
+      <entry key="MS500" value="2.4748702215960846E-9" />
+      <entry key="S2" value="0.007160000828989649" />
+      <entry key="S5" value="0.20024691091430438" />
+      <entry key="S10" value="1.4486348263701831" />
+      <entry key="S30" value="12.849735376839961" />
+      <entry key="S60" value="30.305431753390916" />
+      <entry key="M2" value="55.87380681091915" />
+      <entry key="M5" value="100.48774126789561" />
+      <entry key="M10" value="153.5923683085124" />
+      <entry key="M15" value="196.2899085005062" />
+      <entry key="M30" value="277.87843390910007" />
+      <entry key="H1" value="347.67348434489594" />
+      <entry key="H2" value="394.4705148421655" />
+      <entry key="H4" value="421.73259347629147" />
+      <entry key="D1" value="446.73137296161684" />
+      <entry key="W1" value="451.2416391017507" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.000001683622353" />
+      <entry key="MS500" value="1.070024325887136" />
+      <entry key="S2" value="1.5144133539516758" />
+      <entry key="S5" value="1.7665662563928395" />
+      <entry key="S10" value="1.8864008148835507" />
+      <entry key="S30" value="2.5083513420861996" />
+      <entry key="S60" value="3.754555747810207" />
+      <entry key="M2" value="5.874978386960625" />
+      <entry key="M5" value="10.591414831457394" />
+      <entry key="M10" value="17.994898045650082" />
+      <entry key="M15" value="24.547864573100366" />
+      <entry key="M30" value="37.28814692961681" />
+      <entry key="H1" value="48.1011735129042" />
+      <entry key="H2" value="55.272451439122904" />
+      <entry key="H4" value="59.42020217370354" />
+      <entry key="D1" value="63.20466893859277" />
+      <entry key="W1" value="63.885568884187705" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.4302562442745297E-5" />
+      <entry key="MS500" value="0.14951230355790995" />
+      <entry key="S2" value="1.0114044513159255" />
+      <entry key="S5" value="1.709646547427378" />
+      <entry key="S10" value="3.1838527116771416" />
+      <entry key="S30" value="15.250452339949648" />
+      <entry key="S60" value="33.94786693197466" />
+      <entry key="M2" value="61.63567314794436" />
+      <entry key="M5" value="110.97312551680645" />
+      <entry key="M10" value="171.48526711696036" />
+      <entry key="M15" value="220.74059175157126" />
+      <entry key="M30" value="315.0891613877946" />
+      <entry key="H1" value="395.72352765485607" />
+      <entry key="H2" value="449.71324584078644" />
+      <entry key="H4" value="481.136728037356" />
+      <entry key="D1" value="509.93317980520476" />
+      <entry key="W1" value="515.1267943742059" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3H5VooQ10ZAuMdXdHv20hsFsAuE" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "CidrDebugProfileConversion": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.rust.reset.selective.auto.import": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
-    "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
-    "org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon": "",
-    "org.rust.first.attach.projects": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Cargo.Run.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.clean.executor&quot;: &quot;Run&quot;,
+    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.rust.reset.selective.auto.import&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;org.rust.cargo.project.model.PROJECT_DISCOVERY&quot;: &quot;true&quot;,
+    &quot;org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon&quot;: &quot;&quot;,
+    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/target/debug" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="Run" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
+      <option name="buildProfileId" value="release" />
       <option name="command" value="run --package unpass --bin unpass" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
-      <envs />
-      <option name="emulateTerminal" value="true" />
-      <option name="channel" value="DEFAULT" />
-      <option name="requiredFeatures" value="true" />
-      <option name="allFeatures" value="false" />
-      <option name="withSudo" value="false" />
-      <option name="buildTarget" value="REMOTE" />
-      <option name="backtrace" value="SHORT" />
-      <option name="isRedirectInput" value="false" />
-      <option name="redirectInputPath" value="" />
-      <method v="2">
-        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
-      <option name="command" value="run" />
       <envs />
       <option name="emulateTerminal" value="true" />
       <option name="channel" value="DEFAULT" />
@@ -98,5 +172,21 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/src/main.rs</url>
+          <line>7</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/src/dict_file.rs</url>
+          <line>18</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
